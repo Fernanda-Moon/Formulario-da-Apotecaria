@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário da Apotecária - Registro Imperial</title>
+        <link rel="icon" type="maomao" href="img/maomao_icon.png.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="pergaminho-imperial">
+        <div class="container">
+            <h1>📖 Diário da Apotecária</h1>
+            <p class="subtitulo">Caderno de Fórmulas e Venenos</p>
+
+            <form id="apothecaryFormV2">
+                <!-- Nome da Fórmula -->
+                <div class="form-group">
+                    <label for="nomeFormula">Nome da Fórmula ✦</label>
+                    <input type="text" id="nomeFormula" placeholder="Ex: Pó de dormir do Imperador">
+                </div>
+
+                <!-- Categoria -->
+                <div class="form-group">
+                    <label for="categoria">Categoria ✦</label>
+                    <select id="categoria">
+                        <option value="">-- Selecione --</option>
+                        <option value="remedio">Remédio</option>
+                        <option value="veneno">Veneno</option>
+                        <option value="antidoto">Antídoto</option>
+                        <option value="cosmetico">Cosmético</option>
+                        <option value="po">Comestíveis da Maomao</option>
+                    </select>
+                </div>
+
+                <!-- Ingrediente Base -->
+                <div class="form-group">
+                    <label for="base">Ingrediente Base ✦</label>
+                    <input type="text" id="base" placeholder="Ex: Raiz de ginseng, pétalas de lótus">
+                </div>
+
+                <!-- Região de Coleta -->
+                <div class="form-group">
+                    <label for="regiao">Região de Coleta ✦</label>
+                    <select id="regiao">
+                        <option value="">-- Selecione --</option>
+                        <option value="jardim imperial">Jardim Imperial</option>
+                        <option value="montanhas">Montanhas</option>
+                        <option value="pântano">Pântano</option>
+                        <option value="importado">Importado (Rota da Seda)</option>
+                    </select>
+                </div>
+
+                <!-- Propriedades -->
+                <div class="form-group">
+                    <label for="propriedades">Propriedades ✦</label>
+                    <textarea id="propriedades" rows="2" placeholder="Ex: Analgésico, alucinógeno, afrodisíaco..."></textarea>
+                </div>
+
+                <!-- Método de Preparo -->
+                <div class="form-group">
+                    <label for="metodo">Método de Preparo ✦</label>
+                    <input type="text" id="metodo" placeholder="Ex: Decocção, infusão, maceração">
+                </div>
+
+                <!-- Contraindicações -->
+                <div class="form-group">
+                    <label for="contra">Contraindicações ✦</label>
+                    <textarea id="contra" rows="2" placeholder="Ex: Não administrar com álcool, risco para grávidas..."></textarea>
+                </div>
+
+                <!-- Periculosidade (1 a 5) -->
+                <div class="form-group">
+                    <label for="perigo">Periculosidade ✦</label>
+                    <input type="number" id="perigo" min="1" max="5" step="1" placeholder="1 (inofensivo) a 5 (mortal)">
+                </div>
+
+                <!-- Apotecária Responsável -->
+                <div class="form-group">
+                    <label for="responsavel">Apotecária Responsável ✦</label>
+                    <input type="text" id="responsavel" placeholder="Ex: Maomao">
+                </div>
+
+                <!-- Observações -->
+                <div class="form-group">
+                    <label for="obs">Observações ✦</label>
+                    <textarea id="obs" rows="2" placeholder="Anotações extras..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-registrar">📜 Registrar no Diário</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

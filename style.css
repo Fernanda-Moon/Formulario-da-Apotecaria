@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #1a3b5c;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: 
+        linear-gradient(135deg, rgba(212, 175, 55, 0.1) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(212, 175, 55, 0.1) 25%, transparent 25%);
+    background-size: 80px 80px;
+}
+
+.pergaminho-imperial {
+    background: #f0ebd8;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60"><path d="M0 30 L60 30 M30 0 L30 60" stroke="%23a67c52" stroke-width="0.5" opacity="0.1"/></svg>');
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 0 2px #c49a6c inset;
+    border-radius: 20px 20px 8px 8px;
+    padding: 35px;
+    max-width: 800px;
+    width: 100%;
+    position: relative;
+    border-left: 10px solid #c49a6c;
+    border-right: 10px solid #c49a6c;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #0a2f44;
+    text-align: center;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 0 #b68b5c, 4px 4px 0 rgba(0,0,0,0.1);
+    letter-spacing: 2px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-style: italic;
+    color: #5a4a3a;
+    margin-bottom: 30px;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #c49a6c;
+    padding-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: #0a2f44;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 1.1rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #c49a6c;
+    background-color: #faf7f0;
+    border-radius: 8px 8px 20px 20px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: 'Roboto', sans-serif;
+    box-shadow: inset 0 2px 5px rgba(10, 47, 68, 0.1);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #0a2f44;
+    box-shadow: 0 0 0 3px rgba(10, 47, 68, 0.2), inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn-registrar {
+    background: #0a2f44;
+    border: 3px solid #c49a6c;
+    color: #f0ebd8;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 15px 30px;
+    width: 100%;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    box-shadow: 0 8px 0 #051f2e, 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.1s ease;
+    margin-top: 20px;
+}
+
+.btn-registrar:hover {
+    background: #124f6b;
+    transform: translateY(2px);
+    box-shadow: 0 6px 0 #051f2e, 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.btn-registrar:active {
+    transform: translateY(6px);
+    box-shadow: 0 2px 0 #051f2e, 0 8px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 600px) {
+    .pergaminho-imperial {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .btn-registrar {
+        font-size: 1.3rem;
+    }
+}
